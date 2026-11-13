@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 #
 # SCIRS2 Policy Compliance Verification Script
-# Copyright: COOLJAPAN OU (Team Kitasan)
+# Copyright: COOLJAPAN OU (Team KitaSan)
 #
 # This script verifies that rs3gw complies with all SCIRS2 policies
 # Run this before committing code or in CI/CD pipelines

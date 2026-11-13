@@ -1,7 +1,7 @@
 # SCIRS2 Policy Compliance Document
 
 **Project**: rs3gw - High-Performance AI/HPC Object Storage Gateway
-**Author/Copyright**: COOLJAPAN OU (Team Kitasan)
+**Author/Copyright**: COOLJAPAN OU (Team KitaSan)
 **Last Updated**: 2026-01-03
 **Policy Version**: 1.0
 
@@ -329,7 +329,7 @@ All policies are verified in CI/CD:
 
 ## Contact and Contributions
 
-**Organization**: COOLJAPAN OU (Team Kitasan)
+**Organization**: COOLJAPAN OU (Team KitaSan)
 **Repository**: https://github.com/cool-japan/rs3gw
 **SciRS2 Ecosystem**: https://github.com/cool-japan/scirs
 

@@ -1,4 +1,4 @@
-// Copyright (c) 2026 COOLJAPAN OU (Team Kitasan)
+// Copyright (c) 2026 COOLJAPAN OU (Team KitaSan)
 // SPDX-License-Identifier: MIT
 
 //! Predictive Analytics & Insights Module
